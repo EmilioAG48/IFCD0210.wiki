@@ -7,42 +7,43 @@
     <title>Quick hummus recipe</title>
   </head>
   <body>
-Dr. Eleanor Gaye
-Awesome Science faculty
-University of Awesome
-Bobtown, CA 99999,
-USA
-Tel: 123-456-7890
-Email: no_reply@example.com
+	  
+	  <p style="text-align:rigt;"> Dr. Eleanor Gaye <br>
+Awesome Science faculty <br>
+University of Awesome <br>
+Bobtown, CA 99999, <br>
+USA <br>
+Tel: 123-456-7890 <br>
+Email: no_reply@example.com <br>
 
-20 January 2016
+	20 January 2016 </p>
 
-Miss Eileen Dover
-4321 Cliff Top Edge
-Dover, CT9 XXX
-UK
+ <p>Miss Eileen Dover <br>
+4321 Cliff Top Edge <br>
+Dover, CT9 XXX<br>
+UK</p> 
 
 
-Re: Eileen Dover university application
+	  <p><strong>Re: Eileen Dover university application</strong></p>
 
-Dear Eileen,
+	<p>Dear Eileen,</p>
 
-Thank you for your recent application to join us at the University of Awesome's science faculty to study as part of your PhD next year. I will answer your questions one by one, in the following sections.
+	  <p>Thank you for your recent application to join us at the University of Awesome's science faculty to study as part of your PhD next year. I will answer your questions one by one, in the following sections.</p>
 
-Starting dates
+<p><strong>Starting dates</strong></p>
 
-We are happy to accommodate you starting your study with us at any time, however it would suit us better if you could start at the beginning of a semester; the start dates for each one are as follows:
+	  <p>We are happy to accommodate you starting your study with us at any time, however it would suit us better if you could start at the beginning of a semester; the start dates for each one are as follows:</p>
 
 First semester: 9 September 2016
 Second semester: 15 January 2017
 Third semester: 2 May 2017
 
-Please let me know if this is ok, and if so which start date you would prefer.
+	  <p>Please let me know if this is ok, and if so which start date you would prefer.</p>
 
-You can find more information about important university dates on our website.
+	  <p>You can find more information about important university dates on our website.</p>
 
 
-Subjects of study
+	  <h2>Subjects of study</h2>
 
 At the Awesome Science Faculty, we have a pretty open-minded research facility — as long as the subjects fall somewhere in the realm of science and technology. You seem like an intelligent, dedicated researcher, and just the kind of person we'd like to have on our team. Saying that, of the ideas you submitted we were most intrigued by are as follows, in order of priority:
 
@@ -71,6 +72,5 @@ Dr Eleanor Gaye
 
 University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq
   </body>
-</html>  
-
+</html>
 ```
