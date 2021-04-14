@@ -1,4 +1,5 @@
 ### Etiquetas vistas hasta ahora.  
+```
 <!DOCTYPE html>
 <html>
 <body>
@@ -22,4 +23,6 @@ compañero del alma, tan temprano. <br>
 
 </body>
 </html>
+
+```
 
