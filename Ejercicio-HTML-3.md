@@ -7,7 +7,7 @@
     <title>Quick hummus recipe</title>
   </head>
   <body>
-	  <h1> Quick hummus recipea</h1>
+	  <h1 style="background-color:cyan;color:blue;"> Quick hummus recipea</h1>
 
  <p>  This recipe makes quick, tasty hummus, with no messing. It has been adapted from a number of different recipes that I have read over the years.<p>
 
