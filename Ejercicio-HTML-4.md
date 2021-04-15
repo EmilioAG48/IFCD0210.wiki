@@ -9,23 +9,25 @@ Carta para la intranet de la Universidad.
   </head>
   <body>
 	  
-	  <p style="text-align:rigt;"> Dr. Eleanor Gaye <br>
+	  <addres> Dr. Eleanor Gaye <br>
 Awesome Science faculty <br>
 University of Awesome <br>
 Bobtown, CA 99999, <br>
 USA <br>
-Tel: 123-456-7890 <br>
-Email: no_reply@example.com <br>
+		  <strong>Tel:</strong> 123-456-7890 <br>
+		<strong>  Email: </strong> no_reply@example.com <br>
 
-	20 January 2016 </p>
+	<p>20 January 2016 </p>
 
- <p>Miss Eileen Dover <br>
+ <addres>
+	 <strong> Miss Eileen Dover</strong> <br>
 4321 Cliff Top Edge <br>
 Dover, CT9 XXX<br>
-UK</p> 
+UK
+</addres> 
 
 
-	  <p><strong>Re: Eileen Dover university application</strong></p>
+	  <h1>Re: Eileen Dover university application</h1>
 
 	<p>Dear Eileen,</p>
 
@@ -53,16 +55,12 @@ UK</p>
 	<li>Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 10<sup>3</sup> increasing to 3 × 10<sup>4</sup>.)</li>
   <li> <abbr title="Hypertext Markup Language">HTML</abbr> and <abbr title="Cascading Style sheets">HTML</abbr> constructs for representing musical scores.</li>
 </ol>
+  <p>So please can you provide more information on each of these subjects, including how long you'd expect the research to take, required staff and other resources, and anything else you think we'd need to know? Thanks.</p>
 
 
+	  <h2>Exotic dance moves</h2>
 
-
-So please can you provide more information on each of these subjects, including how long you'd expect the research to take, required staff and other resources, and anything else you think we'd need to know? Thanks.
-
-
-Exotic dance moves
-
-Yes, you are right! As part of my post-doctorate work, I did study exotic tribal dances. To answer your question, my favourite dances are as follows, with definitions:
+	  <p>Yes, you are right! As part of my post-doctorate work, I did study exotic tribal dances. To answer your question, my favourite dances are as follows, with definitions:</p>
 
 Polynesian chicken dance
 A little known but very influential dance dating back as far as 300BC, a whole village would dance around in a circle like chickens, to encourage their livestock to be "fruitful".
