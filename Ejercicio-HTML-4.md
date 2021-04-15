@@ -53,7 +53,7 @@ UK
 <ol>
 	<li>Turning H<sub>2</sub>O into wine, and the health benefits of Resveratrol (C<sub>14</sub>H<sub>12</sub>O<sub>3</sub>.)</li>
 	<li>Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 10<sup>3</sup> increasing to 3 × 10<sup>4</sup>.)</li>
-  <li> <abbr title="Hypertext Markup Language">HTML</abbr> and <abbr title="Cascading Style sheets">HTML</abbr> constructs for representing musical scores.</li>
+  <li> <abbr title="Hypertext Markup Language">HTML</abbr> and <abbr title="Cascading Style sheets">CSS</abbr> constructs for representing musical scores.</li>
 </ol>
   <p>So please can you provide more information on each of these subjects, including how long you'd expect the research to take, required staff and other resources, and anything else you think we'd need to know? Thanks.</p>
 
@@ -62,19 +62,25 @@ UK
 
 	  <p>Yes, you are right! As part of my post-doctorate work, I did study exotic tribal dances. To answer your question, my favourite dances are as follows, with definitions:</p>
 
-Polynesian chicken dance
-A little known but very influential dance dating back as far as 300BC, a whole village would dance around in a circle like chickens, to encourage their livestock to be "fruitful".
-Icelandic brownian shuffle
-Before the Icelanders developed fire as a means of getting warm, they used to practice this dance, which involved huddling close together in a circle on the floor, and shuffling their bodies around in imperceptibly tiny, very rapid movements. One of my fellow students used to say that he thought this dance inspired modern styles such as Twerking.
-Arctic robot dance
+		  <p>Polynesian chicken dance</p>
+		 <blockquote> 
+			 A little known but very influential dance dating back as far as 300BC, a whole village would dance around in a circle like chickens, to encourage their livestock to be "fruitful".</blockquote> 
+		  
+		  <p>Icelandic brownian shuffle</p>
+<blockquote> 		  
+	Before the Icelanders developed fire as a means of getting warm, they used to practice this dance, which involved huddling close together in a circle on the floor, and shuffling their bodies around in imperceptibly tiny, very rapid movements. One of my fellow students used to say that he thought this dance inspired modern styles such as Twerking.</blockquote> 
+	
+	<p>Arctic robot dance</p>
+<blockquote>	
 An interesting example of historic misinformation, English explorers in the 1960s believed to have discovered a new dance style characterized by "robotic", stilted movements, being practiced by inhabitants of Northern Alaska and Canada. Later on however it was discovered that they were just moving like this because they were really cold.
+	</blockquote>
+		  
+		  <p>For more of my research, see <a href="https://www.google.com/">my exotic dance research page.</a></p>
 
-For more of my research, see my exotic dance research page.
+		  <p>Yours sincerely,</p>
+		  <p>Dr Eleanor Gaye</p><br>
 
-Yours sincerely,
-Dr Eleanor Gaye
-
-University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq
+		  <p>University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq</p>
   </body>
 </html>
 ```
