@@ -34,23 +34,28 @@ UK</p>
 <p><strong>Starting dates</strong></p>
 
 	  <p>We are happy to accommodate you starting your study with us at any time, however it would suit us better if you could start at the beginning of a semester; the start dates for each one are as follows:</p>
-
-First semester: 9 September 2016
-Second semester: 15 January 2017
-Third semester: 2 May 2017
+<ul>
+  <li>First semester: 9 September 2016</li>
+  <li>Second semester: 15 January 2017</li>
+  <li>Third semester: 2 May 2017</li>
+</ul>
 
 	  <p>Please let me know if this is ok, and if so which start date you would prefer.</p>
 
-	  <p>You can find more information about important university dates on our website.</p>
+	  <p>You can find more information about <a href="https://www.google.com/">important university dates</a> important university dates on our website.</p>
 
 
 	  <h2>Subjects of study</h2>
 
-At the Awesome Science Faculty, we have a pretty open-minded research facility — as long as the subjects fall somewhere in the realm of science and technology. You seem like an intelligent, dedicated researcher, and just the kind of person we'd like to have on our team. Saying that, of the ideas you submitted we were most intrigued by are as follows, in order of priority:
+<p>At the Awesome Science Faculty, we have a pretty open-minded research facility — as long as the subjects fall somewhere in the realm of science and technology. You seem like an intelligent, dedicated researcher, and just the kind of person we'd like to have on our team. Saying that, of the ideas you submitted we were most intrigued by are as follows, in order of priority:</p>
+<ol>
+	<li>Turning H<sub>2</sub>O into wine, and the health benefits of Resveratrol (C<sub>14</sub>H<sub>12</sub>O<sub>3</sub>.)</li>
+	<li>Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 10<sup>3</sup> increasing to 3 × 10<sup>4</sup>.)</li>
+  <li> <abbr title="Hypertext Markup Language">HTML</abbr> and <abbr title="Cascading Style sheets">HTML</abbr> constructs for representing musical scores.</li>
+</ol>
 
-Turning H2O into wine, and the health benefits of Resveratrol (C14H12O3.)
-Measuring the effect on performance of funk bassplayers at temperatures exceeding 30°C (86°F), when the audience size exponentially increases (effect of 3 × 103 increasing to 3 × 104.)
-HTML and CSS constructs for representing musical scores.
+
+
 
 So please can you provide more information on each of these subjects, including how long you'd expect the research to take, required staff and other resources, and anything else you think we'd need to know? Thanks.
 
