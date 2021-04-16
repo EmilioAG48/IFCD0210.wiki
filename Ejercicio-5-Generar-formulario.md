@@ -1,21 +1,39 @@
-### Generar el formulario siguiente de acuerdo a los siguientes requisitos  
+### Generar el formulario segun requisitos  
 ```
 <!DOCTYPE html>
 <html>
 <body>
 
-<h2>Grouping Form Data with Fieldset</h2>
-
-<p>The fieldset element is used to group related data in a form, and the legend element defines a caption for the fieldset element.</p>
 
 <form action="/action_page.php">
   <fieldset>
-    <legend>Personalia:</legend>
-    <label for="fname">First name:</label><br>
-    <input type="text" id="fname" name="fname" value="John"><br>
-    <label for="lname">Last name:</label><br>
+    <legend>Preferencias</legend>
+     <!-- 
+      checkboxes con: geografía, Lengua, Matematicas, Historia.
+     -->
+    <input type="checkbox" id="vehicle1" name="asignatura" value="asignaturageografia">
+    <label for="vehicle1"> Geografía</label>
+    <input type="checkbox" id="vehicle2" name="asignatura" value="Car">
+    <label for="vehicle2"> Lengua</label>
+    <input type="checkbox" id="vehicle3" name="asignatura" value="Boat">
+    <label for="vehicle3"> Matemáticas</label>
+    <input type="checkbox" id="vehicle3" name="asignatura" value="Boat">
+    <label for="vehicle3"> Historia</label><br><br>
+ <!-- 
+     textarea con texto: Escriba aquí,....
+     -->
+   
+
+     
+    <label for="fname">DNI</label>
+    <input type="text" id="fname" name="fname" value="John">
+    <label for="lname">Nombre</label>
     <input type="text" id="lname" name="lname" value="Doe"><br><br>
+   <!-- 
+      <input type="text" id="lname" name="lname" value="Doe"><br><br>
     <input type="submit" value="Submit">
+     -->
+
   </fieldset>
 </form>
 
