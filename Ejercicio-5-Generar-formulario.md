@@ -9,9 +9,9 @@
   <!-- primer fieldset para agrupar las preferencias -->
   <fieldset>
     <legend>Preferencias</legend>
-     <!-- 
-      checkboxes con: geografía, Lengua, Matematicas, Historia.
-     -->
+   
+       <!--  checkboxes con: geografía, Lengua, Matematicas, Historia.-->
+     
     <input type="checkbox" id="vehicle1" name="asignatura" value="asignaturageografia">
     <label for="vehicle1"> Geografía</label>
     <input type="checkbox" id="vehicle2" name="asignatura" value="Car">
@@ -75,6 +75,9 @@
   <!--  segundo fieldset con "rellene las opciones siguientes"-->
 
   <fieldset>
+
+    <!-- radiobuttons en vertical -->
+
     <legend>Rellene las opciones siguientes</legend>
     <input type="radio" id="male" name="gender" value="male">
     <label for="male">Tarjeta aceleradora</label><br>
@@ -82,6 +85,8 @@
     <label for="male">Monitor LED</label><br>
     <input type="radio" id="female" name="gender" value="female">
     <label for="female">SSD</label> <br><br>
+
+    <!-- introducir datos -->
 
     <label for="fname">DNI</label>
     <input type="text" id="fname" name="fname" value="">
@@ -91,6 +96,46 @@
     <input type="text" id="lname" name="lname" value=""><br><br>
     <label for="lname">Teléfono</label>
     <input type="text" id="lname" name="lname" value=""><br><br>
+
+<!-- control elegir color -->
+
+<label for="favcolor">Eliga un color: </label>
+<input type="color" id="favcolor" name="favcolor" value="#99f00ff"><br><br>
+
+ 
+<input type="checkbox" id="vehicle1" name="asignatura" value="asignaturageografia">
+<label for="vehicle1"> Matemáticas</label>
+<input type="checkbox" id="vehicle2" name="asignatura" value="Car">
+<label for="vehicle2"> Historia</label>
+<input type="checkbox" id="vehicle3" name="asignatura" value="Boat">
+<label for="vehicle3"> Geografía</label>
+<input type="checkbox" id="vehicle3" name="asignatura" value="Boat">
+<label for="vehicle3"> Lengua</label><br><br>
+
+<!-- Control elegir ficheros -->
+
+<label for="myfile">Elija un fichero: </label>
+<input type="file" id="myfile" name="myfile"><br><br>
+
+
+   <!--    textarea con texto: Escriba aquí,.... -->
+   <textarea name="message" rows="7" cols="57">Escriba aquí, por favor</textarea><br>
+      
+
+   <label for="appt">Elegir Hora:</label>
+   <input type="time" id="appt" name="appt"><br><br>
+
+
+    <!--  lista desplegable -->
+
+    <select id="lenguaje" name="lenguaje">
+      <option value="Java">Java</option>
+      <option value="Python">Python</option>
+      <option value="HTML">HTML</option>
+      <option value="Visual_basic" selected>Visual basic</option>
+    </select>
+    <br><br>
+
 
   </fieldset>
 
