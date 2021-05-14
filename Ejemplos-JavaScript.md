@@ -1,8 +1,8 @@
 ```javascript
-// ------------------ RELLENAR LISTA (ul, ol) DESDE JAVASCRIPT. ------------
+// ------------------ RELLENAR LISTA (ul, ol) DESDE JAVASCRIPT.  a partir de una ARRAY ------------
 
 // En el HTML debo tener esta declaración.
-// <div>
+// <div>   <------- Si a esta div le declaramos una clase, en css le podemos asignar color y tamaño por ejemplo.
 //   <ol id='ejercicio4'></ul>
 // </div>
 
