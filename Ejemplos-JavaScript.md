@@ -33,3 +33,20 @@ rellenarUl();
 ```
 
 ***
+
+```html
+// ---------------- CONCATENAR TEXTO  CON UNA FUNCION DE JAVASCRIPT -------------------
+
+//  esta subrutina recibe dos cadenas de texto y las displaya en la consola concatenadas.
+
+const divJS = document.getElementById("javascript");
+
+// Ejercicio 2
+const concatenarStrings = (cadena1, cadena2) => {
+    let mensaje = "";
+    mensaje = cadena1 + " " + cadena2;
+    console.log(mensaje.toLowerCase());
+};
+
+concatenarStrings("Hola", "Focyl");
+```
