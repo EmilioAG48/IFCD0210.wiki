@@ -1,4 +1,5 @@
 ```javascript
+// ------------------ RELLENAR LISTA (ul, ol) DESDE JAVASCRIPT. ------------
 // En el HTML debo tener esta declaración.
 // <div>
 //   <ol id='ejercicio4'></ul>
