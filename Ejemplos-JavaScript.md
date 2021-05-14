@@ -1,4 +1,4 @@
- ### ------------------ RELLENAR LISTA (ul, ol) DESDE JAVASCRIPT.  a partir de una ARRAY ------------
+ ### ------------------ Rellenar lista (ul, ol) desde JavaScript a partir de una ARRAY ------------
 ```javascript
 
 
@@ -34,7 +34,7 @@ rellenarUl();
 ```
 
 ***
-### ---------------- CONCATENAR TEXTO  CON UNA FUNCION DE JAVASCRIPT -------------------
+### ---------------- Concatenar texto con una funcion JavaScript  -------------------
 
 ```javascript
 
