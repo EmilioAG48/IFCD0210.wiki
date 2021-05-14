@@ -1,4 +1,4 @@
-```
+```HTML
 const rellenarUl = () => {
   //Declaro el array con los deportes
   const deportes = ["baloncesto", "tenis", "volleyball", "futbol", "pingpong"];
