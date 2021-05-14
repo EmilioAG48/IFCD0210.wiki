@@ -2,7 +2,7 @@
 ```javascript
 
 
-// En el HTML debo tener declarado este <div>.
+// En el HTML debo tener declarado este <div> el <ol> con su id.
 // <div>   <------- Si a esta div le declaramos una clase, en css le podemos asignar color y tamaño por ejemplo.
 //   <ol id='ejercicio4'></ul>
 // </div>
