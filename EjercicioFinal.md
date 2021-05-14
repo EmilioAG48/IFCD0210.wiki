@@ -1,4 +1,4 @@
-````
+```
 const rellenarUl = () => {
   //Declaro el array con los deportes
   const deportes = ["baloncesto", "tenis", "volleyball", "futbol", "pingpong"];
@@ -15,4 +15,4 @@ const rellenarUl = () => {
     //Añado el LI al Fragmento
     fragment.appendChild(itemList);
   }
-````
+```
