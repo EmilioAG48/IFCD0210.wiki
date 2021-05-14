@@ -69,3 +69,38 @@ const compararNumeros = () => {
 };
 compararNumeros();
 ```
+
+***
+### // -------- Crear OBJETO con datos (película o libro favorito, etc) displayar sus datos. ----
+
+```javascript
+
+
+//   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
+//   </div>
+
+const rellenarPeliFav = () => {
+    const peliculaFav = {
+        title: "Baby Driver",
+        director: "Mustang",
+        year: 1969,
+        duration: 145,
+        img: "https://www.nacionrex.com/__export/1513982279509/sites/debate/img/2017/12/22/baby_driver_poster.jpg_458947530.jpg",
+        genre: "scifi",
+    };
+
+    const parrafoPelicula = document.createElement("P");
+    parrafoPelicula.innerHTML = `Mi película favorita es <strong>${peliculaFav.title}</strong> cuyo director es <em>${peliculaFav.director}
+</em> su duraccion es <span class="pelicula">${peliculaFav.duration}</span><br>
+<img src="${peliculaFav.img}" alt="${peliculaFav.title}">
+`;
+
+    divJS.appendChild(parrafoPelicula);
+};
+
+rellenarPeliFav();
+
+***
+
+
+```
