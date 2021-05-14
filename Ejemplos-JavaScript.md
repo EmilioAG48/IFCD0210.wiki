@@ -34,7 +34,7 @@ rellenarUl();
 ```
 
 ***
-### // ---------------- CONCATENAR TEXTO  CON UNA FUNCION DE JAVASCRIPT -------------------
+### ---------------- CONCATENAR TEXTO  CON UNA FUNCION DE JAVASCRIPT -------------------
 
 ```javascript
 
@@ -42,7 +42,6 @@ rellenarUl();
 
 const divJS = document.getElementById("javascript");
 
-// Ejercicio 2
 const concatenarStrings = (cadena1, cadena2) => {
     let mensaje = "";
     mensaje = cadena1 + " " + cadena2;
@@ -53,9 +52,8 @@ concatenarStrings("Hola", "Focyl");
 ```
 
 ***
-
+### -------------- Comparar dos números -------------------------
 ```javascript
-// ------- COMPARAR DOS NUMEROS Y DISPLAYAR SI SON IGUALES,MAYOR,MENOR QUE EL OTRO.
 
 const compararNumeros = () => {
     let num1 = parseInt(prompt("Introduce numero1"));
