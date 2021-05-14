@@ -75,7 +75,6 @@ compararNumeros();
 
 ```javascript
 
-
 //   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
 //   </div>
 
@@ -103,4 +102,35 @@ rellenarPeliFav();
 ***
 
 
+```javascritp
+// Crear una CLASE para calcular el área, instanciarla y displayar creando un elemento (p).
+//   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
+//   </div>
+
+class Figura {
+    constructor(tipo, altura, anchura) {
+        this.tipo = tipo;
+        this.altura = altura;
+        this.anchura = anchura;
+    }
+
+    calcularArea() {
+        return this.altura * this.anchura;
+    }
+    imprimir() {
+        return `Soy un ${this.tipo} mi anchura es ${this.anchura} y mi altura es ${this.altura}.`;
+    }
+}
+
+const rectangulo = new Figura("rectangulo", 12, 48);
+
+const parrafoObjeto = document.createElement("P");
+
+let mensajeObjeto = rectangulo.imprimir();
+mensajeObjeto += ` mi area es igual a ${rectangulo.calcularArea()}`;
+parrafoObjeto.textContent = mensajeObjeto;
+
+divJS.appendChild(parrafoObjeto);
 ```
+
+***
