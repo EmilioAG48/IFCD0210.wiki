@@ -1,5 +1,5 @@
 ### Generar el formulario segun requisitos  
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
