@@ -1,5 +1,8 @@
 ```javascript
-// Ejercicio 4
+// En el HTML debo tener esta declaración.
+// <div>
+//   <ol id='ejercicio4'></ul>
+// </div>
 
 const rellenarUl = () => {
     //Declaro el array con los deportes
