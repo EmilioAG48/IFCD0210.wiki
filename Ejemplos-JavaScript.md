@@ -34,7 +34,7 @@ rellenarUl();
 
 ***
 
-```html
+```javascript
 // ---------------- CONCATENAR TEXTO  CON UNA FUNCION DE JAVASCRIPT -------------------
 
 //  esta subrutina recibe dos cadenas de texto y las displaya en la consola concatenadas.
