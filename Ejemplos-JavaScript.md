@@ -50,3 +50,21 @@ const concatenarStrings = (cadena1, cadena2) => {
 
 concatenarStrings("Hola", "Focyl");
 ```
+
+```javascript
+// ------- COMPARAR DOS NUMEROS Y DISPLAYAR SI SON IGUALES,MAYOR,MENOR QUE EL OTRO.
+
+const compararNumeros = () => {
+    let num1 = parseInt(prompt("Introduce numero1"));
+    let num2 = parseInt(prompt("Introduce numero2"));
+
+    if (num1 === num2) {
+        alert(`${num1} es igual a ${num2}`);
+    } else if (num1 > num2) {
+        alert(`${num1} es mayor que ${num2}`);
+    } else {
+        alert(`${num1} es menor que ${num2}`);
+    }
+};
+compararNumeros();
+```
