@@ -51,6 +51,8 @@ const concatenarStrings = (cadena1, cadena2) => {
 concatenarStrings("Hola", "Focyl");
 ```
 
+***
+
 ```javascript
 // ------- COMPARAR DOS NUMEROS Y DISPLAYAR SI SON IGUALES,MAYOR,MENOR QUE EL OTRO.
 
