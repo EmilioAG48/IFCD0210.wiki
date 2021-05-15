@@ -54,8 +54,10 @@ const RellenarSelect = () => {
 
     for (const day of days) {
         const selectItem = document.createElement('OPTION')
+
         // selectItem.setAttribute('value', day.toLowerCase()) // esta funcion asi no hace minusculas.
         // selectItem.textContent = day // esto deberia estar con su linea de arriba pero no hace lowerCase.
+
         selectItem.textContent = day.toLowerCase() // he probado esto y asi si hace lowercase.
         fragment.appendChild(selectItem)
     }
