@@ -1,5 +1,6 @@
  ### ------------------ Rellenar lista (ul, ol) desde JavaScript a partir de una ARRAY ------------
 ```javascript
+
 // En el HTML debo tener declarado este <div> el <ol> con su id.
 // <div>   <------- Si a esta div le declaramos una clase, en css le podemos asignar color y tamaño por ejemplo.
 //   <ol id='ejercicio4'></ul>
@@ -29,12 +30,12 @@ const rellenarUl = () => {
 };
 
 rellenarUl();
+
 ```
 
 ***
 ### //DOM. Rellenar elemento (select) a partir de una array
 ```javascript
-//DOM. Rellenar elemento (select) a partir de una array
 
 // < h1 id = "title" > DOM - Crear e insertar elementos I < /h1> <--- declarar esto si quiero modificarl mas abajo.
 //     select id = "daysSelect" > < /select> <--- debo tener esta declaracion para poder añadir la (option).
@@ -68,7 +69,6 @@ const rellenarSelect = () => {
 }
 rellenarSelect();
 ```
-
 ***
 ### ---------------- Concatenar texto con una funcion JavaScript  -------------------
 
