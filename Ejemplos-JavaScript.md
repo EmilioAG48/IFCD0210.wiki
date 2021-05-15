@@ -1,7 +1,5 @@
  ### ------------------ Rellenar lista (ul, ol) desde JavaScript a partir de una ARRAY ------------
 ```javascript
-
-
 // En el HTML debo tener declarado este <div> el <ol> con su id.
 // <div>   <------- Si a esta div le declaramos una clase, en css le podemos asignar color y tamaño por ejemplo.
 //   <ol id='ejercicio4'></ul>
@@ -31,6 +29,41 @@ const rellenarUl = () => {
 };
 
 rellenarUl();
+```
+
+***
+### //DOM. Rellenar elemento (select) a partir de una array
+```javascript
+
+// < h1 id = "title" > DOM - Crear e insertar elementos I < /h1> <--- declarar esto si quiero modificarl mas abajo.
+//     select id = "daysSelect" > < /select> <--- debo tener esta declaracion para poder añadir la (option).
+
+const RellenarSelect = () => {
+    // Esto no es más que para cambiar el texto del h1. es opcional.
+    title.innerHTML = 'DOM - insertar option en elemento select'
+
+    // Declaro y relleno una array;
+    const days = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo']
+
+    // obtengo el (selector) donde voy a insertar los valores (option)
+    const selectDays = document.getElementById('daysSelect')
+    //--------------------------------------------------------------------
+    // creo el fragmento donde voy a insertar los (option), para almacenarlos antes de displayarlos todos juntos.
+    // y acontinuacion con un for los voy añadiendo.
+    const fragment = document.createDocumentFragment()
+
+    for (const day of days) {
+        const selectItem = document.createElement('OPTION')
+        // selectItem.setAttribute('value', day.toLowerCase()) // esta funcion asi no hace minusculas.
+        // selectItem.textContent = day // esto deberia estar con su linea de arriba pero no hace lowerCase.
+        selectItem.textContent = day.toLowerCase() // he probado esto y asi si hace lowercase.
+        fragment.appendChild(selectItem)
+    }
+    //---------------------------------------------------------------------------
+    // finalmente inserto de una sola vez todo el contenido.
+    selectDays.appendChild(fragment);
+}
+RellenarSelect();
 ```
 
 ***
