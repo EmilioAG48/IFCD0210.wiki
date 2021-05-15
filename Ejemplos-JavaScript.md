@@ -102,6 +102,7 @@ rellenarPeliFav();
 ***
 
 ### // Crear una CLASE para calcular el área, instanciarla y displayar creando un elemento (p).
+
 ```javascritp
 
 //   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
@@ -131,6 +132,5 @@ mensajeObjeto += ` mi area es igual a ${rectangulo.calcularArea()}`;
 parrafoObjeto.textContent = mensajeObjeto;
 
 divJS.appendChild(parrafoObjeto);
-```
 
-***
+```
