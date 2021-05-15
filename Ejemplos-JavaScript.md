@@ -103,7 +103,7 @@ rellenarPeliFav();
 
 ### // Crear una CLASE para calcular el área, instanciarla y displayar creando un elemento (p).
 
-```javascritp
+```javascript
 
 //   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
 //   </div>
@@ -134,3 +134,5 @@ parrafoObjeto.textContent = mensajeObjeto;
 divJS.appendChild(parrafoObjeto);
 
 ```
+
+***
