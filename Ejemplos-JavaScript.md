@@ -34,11 +34,12 @@ rellenarUl();
 ***
 ### //DOM. Rellenar elemento (select) a partir de una array
 ```javascript
+//DOM. Rellenar elemento (select) a partir de una array
 
 // < h1 id = "title" > DOM - Crear e insertar elementos I < /h1> <--- declarar esto si quiero modificarl mas abajo.
 //     select id = "daysSelect" > < /select> <--- debo tener esta declaracion para poder añadir la (option).
 
-const RellenarSelect = () => {
+const rellenarSelect = () => {
     // Esto no es más que para cambiar el texto del h1. es opcional.
     title.innerHTML = 'DOM - insertar option en elemento select'
 
@@ -56,8 +57,8 @@ const RellenarSelect = () => {
         const selectItem = document.createElement('OPTION')
 
         // selectItem.setAttribute('value', day.toLowerCase()) // esta funcion asi no hace minusculas.
-        // selectItem.textContent = day // esto deberia estar con su linea de arriba pero no hace lowerCase.
 
+        // selectItem.textContent = day // esto deberia estar con su linea de arriba pero no hace lowerCase.
         selectItem.textContent = day.toLowerCase() // he probado esto y asi si hace lowercase.
         fragment.appendChild(selectItem)
     }
@@ -65,7 +66,7 @@ const RellenarSelect = () => {
     // finalmente inserto de una sola vez todo el contenido.
     selectDays.appendChild(fragment);
 }
-RellenarSelect();
+rellenarSelect();
 ```
 
 ***
