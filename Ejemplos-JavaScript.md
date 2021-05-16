@@ -25,8 +25,32 @@
 </html>
 ```
 ```javascript
-
+const gallery = document.getElementById('gallery')
+gallery.addEventListener('click', (e) => {
+    e.target.classList.add('red')
+})
 ```
+```css
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+}
+
+.gallery__item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.red {
+    background: red;
+}
+```
+
+***
 
  ### ------------------ Rellenar lista (ul, ol) desde JavaScript a partir de una ARRAY ------------
 ```javascript
