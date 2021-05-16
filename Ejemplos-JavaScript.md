@@ -1,4 +1,7 @@
 ### --------------- Pulsadores con Div`s --------------------
+https://www.youtube.com/watch?v=UVPnw_APpAk&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=28  
+https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d766e8ad  
+
 ```html
 <!DOCTYPE html>
 <html lang="es">
