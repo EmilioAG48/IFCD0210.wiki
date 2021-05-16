@@ -1,3 +1,33 @@
+### --------------- Pulsadores con Div`s --------------------
+```html
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Objeto evento</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="gallery" class="gallery">
+      <div class="gallery__item">1</div>
+      <div class="gallery__item">2</div>
+      <div class="gallery__item">3</div>
+      <div class="gallery__item">4</div>
+      <div class="gallery__item">5</div>
+      <div class="gallery__item">6</div>
+      <div class="gallery__item">7</div>
+      <div class="gallery__item">8</div>
+      <div class="gallery__item">9</div>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
+```
+```javascript
+
+```
+
  ### ------------------ Rellenar lista (ul, ol) desde JavaScript a partir de una ARRAY ------------
 ```javascript
 
