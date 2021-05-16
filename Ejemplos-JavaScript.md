@@ -1,4 +1,6 @@
-### --------------- Pulsadores con Div`s --------------------
+### --------------- Pulsadores con Div`s --------------------  
+en este vídeo además explica (preventdefault) y temas relacionados con (addeventlistener);  
+
 https://www.youtube.com/watch?v=UVPnw_APpAk&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=28  
 https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d766e8ad  
 
