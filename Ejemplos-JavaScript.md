@@ -29,12 +29,18 @@ https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d
   </body>
 </html>
 ```
+
+***
+
 ```javascript
 const gallery = document.getElementById('gallery')
 gallery.addEventListener('click', (e) => {
     e.target.classList.add('red')
 })
 ```
+
+***
+
 ```css
 .gallery {
     display: grid;
