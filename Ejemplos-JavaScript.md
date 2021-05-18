@@ -175,9 +175,7 @@ compararNumeros();
 ### // -------- Crear OBJETO con datos (película o libro favorito, etc) displayar sus datos. ----
 
 ```javascript
-
-//   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
-//   </div>
+ //   <div id="javascript"></div> ------------ en html debo tener declarado este div con su id.
 
 const rellenarPeliFav = () => {
     const peliculaFav = {
