@@ -204,8 +204,7 @@ rellenarPeliFav();
 
 ```javascript
 
-//   < div id = "divJS" >  ------------ en html debo tener declarado este div con su id.
-//   </div>
+ //   <div id="javascript"></div> ------------ en html debo tener declarado este div con su id.
 
 class Figura {
     constructor(tipo, altura, anchura) {
