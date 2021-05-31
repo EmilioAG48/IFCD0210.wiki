@@ -1,4 +1,4 @@
-``` javascritp
+``` javascript
 class insecto {
   constructor() {}
 }
