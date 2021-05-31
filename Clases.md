@@ -48,6 +48,11 @@ const abejaeuropea = new abeja(insecto, 2, 6, "volador", "polinizar", 1);
 ### solucion del profe.  
 
 ```javascript  
+/**
+ *
+ *
+ * @class Insecto
+ */
 class Insecto {
   constructor(pNumPatas) {
     this.numPatas = pNumPatas;
@@ -62,6 +67,12 @@ class Abeja extends Insecto {
   #numAlas;
   #numAntenas;
 
+  /**
+   *
+   * @param {number} pNumPatas Número de Patas del Insecto
+   * @param {number} pNumAlas Número de Alas
+   * @param {string} pNumAntenas Numero de Antenas
+   */
   constructor(pNumPatas, pNumAlas, pNumAntenas) {
     super(pNumPatas);
     this.#numAlas = pNumAlas;
