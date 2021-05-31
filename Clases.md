@@ -1,13 +1,26 @@
 ``` javascript
-class insecto {
-  constructor() {}
+// clase animales,(insecto, mamiferos).
+// hacia abajo: abeja, abeja europea,....
+// clases: insectos(abejas), mamiferos(ratas)
+
+class animal {
+  constructor(tipo) {
+    this.tipo = tipo; // puede ser insecto mamifero...
+  }
 }
 
-class abeja {
-  constructor(pAlas, pPatas, pTypo, pFunciones, pVida) {
-    this.alas = pAlas;
+class insecto extends animal {
+  constructor(tipo, pPatas, pAlas) {
+    super(tipo);
+    // this.especie = especie;
     this.patas = pPatas;
-    this.typo = pTypo;
+    this.alas = pAlas;
+  }
+}
+
+class abeja extends insecto {
+  constructor(tipo, pPatas, pAlas, pFunciones, pVida) {
+    super(tipo, pPatas, pAlas);
     this.funciones = pFunciones;
     this.vida = pVida;
   }
@@ -22,7 +35,8 @@ class abeja {
   }
 }
 
-const saltamontes = new abeja(2, 6, "volador", "polinizar", 1);
+const abejaeuropea = new abeja(insecto, 2, 6, "volador", "polinizar", 1);
+
 ```
 
 ***
