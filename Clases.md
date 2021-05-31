@@ -1,4 +1,8 @@
+
+### Mi ejercicio  
+
 ``` javascript
+
 // clase animales,(insecto, mamiferos).
 // hacia abajo: abeja, abeja europea,....
 // clases: insectos(abejas), mamiferos(ratas)
@@ -41,7 +45,7 @@ const abejaeuropea = new abeja(insecto, 2, 6, "volador", "polinizar", 1);
 
 ***
 
-### ejercicio del profe.  
+### solucion del profe.  
 
 ```javascript  
 class Insecto {
