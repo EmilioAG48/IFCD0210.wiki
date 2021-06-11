@@ -10,7 +10,7 @@
 
 ***
 ### Jugadores  
-* ELO  
+* ELO (ranking)  
 * Nombre  
 * Apellidos  
 * Localidad
