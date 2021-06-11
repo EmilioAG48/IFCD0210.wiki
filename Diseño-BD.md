@@ -5,7 +5,7 @@
 Organización  
 Lugar  
 Jugadores  
-Jurado  
+Juez  
 Partidas  
 
 ***
@@ -15,6 +15,7 @@ Partidas
 * Apellidos  
 * Localidad
 * Categória  
+* fecha nacimiento  
 * DNI  
 
 ### Partida  
@@ -23,7 +24,10 @@ Partidas
 * fase  
 * resultado  
 * duración  
-* jugadas  
+* nr_jugadas  
+
+### Jurado  
+* 
 
 
 
