@@ -9,7 +9,7 @@ Jurado
 Partidas  
 
 ***
-**Jugadores**:  
+### Jugadores  
 * ELO  
 * Nombre  
 * Apellidos  
@@ -17,7 +17,7 @@ Partidas
 * Categória  
 * DNI  
 
-**Partida**:  
+### Partida  
 * jugador1-blancas  
 * jugador2-negras  
 * fase  
