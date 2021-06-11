@@ -37,9 +37,9 @@
 * dirección  
 
 ### puntuación  
-*puntos  
-*desempate1  
-*desempate2  
+* puntos  
+* desempate1  
+* desempate2  
 
 
 
