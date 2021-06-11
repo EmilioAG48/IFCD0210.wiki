@@ -33,6 +33,14 @@
 * categoría  
 * rol  
 
+### lugar  
+* dirección  
+
+### puntuación  
+*puntos  
+*desempate1  
+*desempate2  
+
 
 
 
