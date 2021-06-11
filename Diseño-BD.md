@@ -18,6 +18,12 @@ Partidas
 * DNI  
 
 **Partida**:  
+* jugador1-blancas  
+* jugador2-negras  
+* fase  
+* resultado  
+* duración  
+* jugadas  
 
 
 
