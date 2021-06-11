@@ -2,11 +2,11 @@
 
 ***
 
--Organización  
-_Lugar  
-Jugadores  
-Juez  
-Partidas  
+- Organización  
+- Lugar  
+- Jugadores  
+- Juez  
+- Partidas  
 
 ***
 ### Jugadores  
@@ -26,8 +26,13 @@ Partidas
 * duración  
 * nr_jugadas  
 
-### Jurado  
-* 
+### Juez  
+* nro licencia
+* Nombre
+* apellidos  
+* categoría  
+* rol  
+
 
 
 
