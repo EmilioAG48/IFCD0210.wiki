@@ -2,8 +2,8 @@
 
 ***
 
--- Organización  
--- Lugar  
+- Organización  
+- Lugar  
 - Jugadores  
 - Juez  
 - Partidas  
