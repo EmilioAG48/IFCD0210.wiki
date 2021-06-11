@@ -17,7 +17,7 @@ Partidas
 * Categória  
 * DNI  
 
-**Partida **:  
+**Partida**:  
 
 
 
