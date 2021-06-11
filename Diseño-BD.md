@@ -47,8 +47,5 @@ diagrama base de datos.
 http://www.databaseanswers.org/data_models/chess_tournaments/index.htm  
 
 ***
-![Diagrama base datos](C:\Users\MAÑANA\Web\SQL\Diagramas)
-
-
 
 
