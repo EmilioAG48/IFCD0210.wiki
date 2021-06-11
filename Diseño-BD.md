@@ -9,7 +9,8 @@ Jurado
 Partidas  
 
 ***
-Jugadores:
+**Jugadores**:
 * Nombre  
 * Apellidos  
 * DNI  
+* ELO  
