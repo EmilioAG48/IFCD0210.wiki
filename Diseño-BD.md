@@ -1,14 +1,11 @@
 ### 11/6/2021.  
-
+DISEÑO BASE DATOS PARA JORNADA AJEDREZ.  
 ***
-
 - Organización  
 - Lugar  
 - Jugadores  
 - Juez  
 - Partidas  
-
-***
 ***
 ### Jugadores  
 * ELO (ranking)  
@@ -18,7 +15,6 @@
 * Categória  
 * fecha nacimiento  
 * DNI  
-
 ### Partida  
 * jugador1-blancas  
 * jugador2-negras  
@@ -26,26 +22,22 @@
 * resultado  
 * duración  
 * nr_jugadas  
-
 ### Juez  
 * nro licencia
 * Nombre
 * apellidos  
 * categoría  
 * rol  
-
 ### lugar  
 * dirección  
-
 ### puntuación  
 * puntos  
 * desempate1  
 * desempate2  
-
 ***
 diagrama base de datos.  
 http://www.databaseanswers.org/data_models/chess_tournaments/index.htm  
-
+***
 ***
 
 
