@@ -48,6 +48,9 @@ estadísticas:
 # Ejercicio 4.  
 ### Docker Compose.  
 
+![Compuse4](https://user-images.githubusercontent.com/82203957/128347193-99d0ab52-bcea-433c-a706-4cf14c456595.PNG)
+
+
 
 ***
 
