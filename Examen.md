@@ -18,3 +18,9 @@ nos ira guiando todo el proceso lo que debemos hacer.
 ![virtual1](https://user-images.githubusercontent.com/82203957/128339244-d320d453-d207-492c-be76-f9e3806071a9.PNG)  
 
 ***
+Por ejemplo seleccionamos 3 gigas de RAM.  
+
+![virtual2](https://user-images.githubusercontent.com/82203957/128340296-fbbce046-7c1c-4088-ac48-312082dfa7cf.PNG)  
+
+***
+
