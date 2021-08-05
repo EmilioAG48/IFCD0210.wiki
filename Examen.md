@@ -31,6 +31,9 @@ Por ejemplo seleccionamos 3 gigas de RAM.
 # Ejercicio 3  
 ### Docker  
 
+![pregunta 3](https://user-images.githubusercontent.com/82203957/128341834-c67bdb75-f35d-4c66-88ca-89113d9a4cb5.PNG)  
+
+
 
 
 
