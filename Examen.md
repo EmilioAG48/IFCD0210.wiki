@@ -50,6 +50,7 @@ estadísticas:
 
 ![Compuse4](https://user-images.githubusercontent.com/82203957/128347193-99d0ab52-bcea-433c-a706-4cf14c456595.PNG)
 
+![arrancados](https://user-images.githubusercontent.com/82203957/128347547-c38e7482-1889-4fd4-9b8a-71f203c9467b.PNG)  
 
 
 ***
