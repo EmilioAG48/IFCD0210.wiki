@@ -33,9 +33,11 @@ Por ejemplo seleccionamos 3 gigas de RAM.
 Buscamos en esta pagina:  
 ![pregunta 3-1url](https://user-images.githubusercontent.com/82203957/128342010-742b409d-25fd-4785-a940-c7094bb4aba2.png)  
 
+ejecutamos los comandos que nos pide:  
 
 ![pregunta 3](https://user-images.githubusercontent.com/82203957/128341834-c67bdb75-f35d-4c66-88ca-89113d9a4cb5.PNG)  
 
+estadísticas:  
 
 
 
