@@ -56,8 +56,29 @@ estadísticas:
 ***
 
 ``` 
+version: "3.3"
 
+services:
+  mysql:
+    image: mysql:5.7
+    volumes:
+      - focyl-mysqldata:/var/lib/mysql
+    ports:
+      - 4408:4408
+    environment: 
+      MYSQL_ROOT_PASSWORD: emilio
+      MYSQL_DATABASE: focyl
+
+ adminer:
+    image: adminer
+    restart: always
+    ports:
+     - 8080:8080      
+volumes:
+    focyl-mysqldata:
 ```
+
+***
 
 # Ejercicio 5.  
 ### Despliegue de un CMS.  
