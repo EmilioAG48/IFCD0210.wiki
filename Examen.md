@@ -8,3 +8,6 @@
 # Ejercicio 2:  
 ### Máquina virtual.  
 Proceso para crear una máquina virtual.  
+![virtual1](https://user-images.githubusercontent.com/82203957/128339244-d320d453-d207-492c-be76-f9e3806071a9.PNG)  
+
+***
