@@ -39,6 +39,10 @@ ejecutamos los comandos que nos pide:
 
 estadísticas:  
 
+![pretunga 3 - 2](https://user-images.githubusercontent.com/82203957/128342386-a82a82c0-0312-4f65-a500-7cb1fa1ea03b.png)  
+
+***
+
 
 
 
