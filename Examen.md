@@ -23,7 +23,8 @@ Por ejemplo seleccionamos 3 gigas de RAM.
 ![virtual2](https://user-images.githubusercontent.com/82203957/128340296-fbbce046-7c1c-4088-ac48-312082dfa7cf.PNG)  
 
 ***
-El resultado según nuestras opciones es el siguiente.:  
+**El resultado según nuestras opciones es el siguiente.:**  
+
 ![virtual3](https://user-images.githubusercontent.com/82203957/128341338-c58cfc3a-c5ab-4b80-a026-2793133402d1.PNG)  
 
 ***
