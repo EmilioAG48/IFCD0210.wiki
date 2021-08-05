@@ -11,6 +11,9 @@ Proceso para crear una máquina virtual.
 * Para crear una máquina virtual primero tendremos instalado el Virtual Box Machine de Oracle con la que vamos a trabajar.  
 * Iniciamos virtual Box de Oracle y empezamos el proceso:  
 > En la **opción nueva**, empezamos el proceso.  
+nos ira guiando todo el proceso lo que debemos hacer.  
+
+
 
 ![virtual1](https://user-images.githubusercontent.com/82203957/128339244-d320d453-d207-492c-be76-f9e3806071a9.PNG)  
 
