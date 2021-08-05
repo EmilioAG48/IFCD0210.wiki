@@ -55,6 +55,10 @@ estadísticas:
 ![abierotos](https://user-images.githubusercontent.com/82203957/128347962-08bf3d8c-d730-40f8-a3a8-239324831ed8.PNG)  
 ***
 
+``` 
+
+```
+
 # Ejercicio 5.  
 ### Despliegue de un CMS.  
 
