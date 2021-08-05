@@ -24,6 +24,9 @@ Por ejemplo seleccionamos 3 gigas de RAM.
 
 ***
 El resultado según nuestras opciones es el siguiente.:  
+![virtual3](https://user-images.githubusercontent.com/82203957/128341338-c58cfc3a-c5ab-4b80-a026-2793133402d1.PNG)  
+
+***
 
 
 
