@@ -52,7 +52,7 @@ estadísticas:
 
 ![arrancados](https://user-images.githubusercontent.com/82203957/128347547-c38e7482-1889-4fd4-9b8a-71f203c9467b.PNG)  
 
-
+![abierotos](https://user-images.githubusercontent.com/82203957/128347962-08bf3d8c-d730-40f8-a3a8-239324831ed8.PNG)  
 ***
 
 # Ejercicio 5.  
